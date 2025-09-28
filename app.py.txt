@@ -1,0 +1,8 @@
+import sys
+
+tasks = []
+
+if len(sys.argv) > 1:
+    if sys.argv[1] == "add":
+        tasks.append(" ".join(sys.argv[2:]))
+        print("Task added:", tasks[-1])
